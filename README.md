@@ -17,7 +17,9 @@
 
 <!-- ── NAVIGATION & STATUS ───────────────────────────────────────── -->
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6_Systems-000000?style=for-the-badge&logo=safari&logoColor=white)](https://shivamkumarmehta64-sketch.github.io/all-websites-3d/)
+[![3D Systems Portfolio](https://img.shields.io/badge/3D_Systems_Portfolio-Live_Vercel-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://all-websites-3d.vercel.app)
+&nbsp;
+[![GitHub Pages](https://img.shields.io/badge/Portfolio-GitHub_Pages-000000?style=for-the-badge&logo=github&logoColor=white)](https://shivamkumarmehta64-sketch.github.io/all-websites-3d/)
 &nbsp;
 [![MetShield-AI](https://img.shields.io/badge/MetShield--AI-SIH_2026-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://aws2026-nu.vercel.app)
 &nbsp;
@@ -199,7 +201,7 @@
 <div align="center">
 
 <sub>
-  Built with precision · Shipped with intent · <a href="https://shivamkumarmehta64-sketch.github.io/all-websites-3d/">Portfolio</a> · <a href="https://aws2026-nu.vercel.app">MetShield-AI Live</a> · <a href="https://shivamkumarmehta64-sketch.github.io/BlackBrowser/">Black Browser</a>
+  Built with precision · Shipped with intent · <a href="https://all-websites-3d.vercel.app">3D Systems Portfolio (Live)</a> · <a href="https://shivamkumarmehta64-sketch.github.io/all-websites-3d/">GitHub Pages Mirror</a> · <a href="https://aws2026-nu.vercel.app">MetShield-AI Live</a> · <a href="https://shivamkumarmehta64-sketch.github.io/BlackBrowser/">Black Browser</a>
 </sub>
 
 <br/><br/>
